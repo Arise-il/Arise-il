@@ -114,7 +114,3 @@ I like following a keystroke through a program. In my shell, pressing Enter can 
 - [Claude Code 101](https://academy.claude.com/verify/a4f983bd2db3055a5933e2e8221dd39e)
 
 </details>
-
-### 💬 Ask me about
-
-> When you run [`ls | wc -l`](https://github.com/Arise-il/minishell), how does `wc` know when to stop reading? The answer is in the file descriptors the shell closes.

@@ -1,0 +1,55 @@
+name: Refresh profile snake
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '24 4 * * *'
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  draw:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Draw the contribution graph for both themes
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#6753cf
+            dist/snake-dark.svg?palette=github-dark&color_snake=#6ef6d4
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish only the graphics on the profile-snake branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s dist/snake.svg
+          test -s dist/snake-dark.svg
+          if git ls-remote --exit-code --heads origin refs/heads/profile-snake >/dev/null; then
+            git fetch --depth=1 origin refs/heads/profile-snake
+            git switch -c profile-snake FETCH_HEAD
+          else
+            git switch --orphan profile-snake
+          fi
+          cp dist/snake.svg dist/snake-dark.svg .
+          git add -- snake.svg snake-dark.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution snake'
+          git push origin HEAD:refs/heads/profile-snake

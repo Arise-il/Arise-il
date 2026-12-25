@@ -64,7 +64,7 @@ I'm a software developer from Morocco, working across systems programming and fu
 
 | Project | What I built |
 | --- | --- |
-| [LeetSpeed](https://github.com/Arise-il/LeetSpeed) | I built the practice and live race screens, leaderboard, profiles, and private-room chat. I wrote four mock APIs to test the UI while the [team](https://github.com/Ykabili/transcendence) built the backend. |
+| [LeetSpeed](https://github.com/Arise-il/LeetSpeed) | This is my personal copy of Ykabili/transcendence, the ft_transcendence project I built with four teammates at 1337. I’m continuing development here to try new features and improve the typing experience. |
 | [minishell](https://github.com/Arise-il/minishell) | Wrote the command execution logic in C, including built-ins, pipelines, redirections, and exit codes. |
 | [ft_irc](https://github.com/Arise-il/IRC) | Built a C++ chat server with a teammate. We used `poll()` to handle multiple clients, channels, and private messages. |
 | [cub3D](https://github.com/Arise-il/cub3d) | Used raycasting in C to turn a 2D map into a first-person maze with textured walls and a minimap. |

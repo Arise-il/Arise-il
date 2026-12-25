@@ -20,12 +20,11 @@
 
 ### 📌 About me
 
-I like following a keystroke through a program. In my shell, pressing Enter can start a whole pipeline of processes. In LeetSpeed, typing a word moves a progress bar on up to three other players’ screens.
+I'm a software developer from Morocco, working across systems programming and full-stack web development. I like understanding how things work under the hood, from memory and processes to servers and databases, and using that to build web apps that are clear and reliable.
 
-- 🎓 I completed the Common Core at **1337 School (42 Network)**. I also took part in **ALX Morocco’s Software Engineering program** before stepping away to focus on my studies.
-- ⚙️ I started with **C and C++**, building a custom memory manager, a Unix shell, and an IRC server.
-- ⌨️ I build web apps with **React and TypeScript**. On [LeetSpeed](https://github.com/Arise-il/LeetSpeed), I worked with four teammates as product owner and frontend developer.
-- 🌱 I’m going deeper into backend development with **Node.js, NestJS, and PostgreSQL**.
+- 🎓 Common Core graduate of **1337 School (42 Network)**
+- ⚙️ Interested in systems programming, networking and backend architecture
+- 🌱 Currently going deeper into backend development
 
 ### 🧰 Languages & tools
 
